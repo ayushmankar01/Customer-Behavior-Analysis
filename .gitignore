@@ -1,0 +1,22 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+# IDE settings
+.idea/
